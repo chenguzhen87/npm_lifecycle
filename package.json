@@ -1,0 +1,58 @@
+{
+  "name": "npm-lifecycle",
+  "version": "1.0.0",
+  "description": "A demonstration project showing npm lifecycle hooks in action",
+  "main": "index.js",
+  "scripts": {
+    "prepublish": "node -e \"console.log('Lifecycle Test: prepublish - Runs before publishing package')\"",
+    "publish": "node -e \"console.log('Lifecycle Test: publish - Runs when publishing package')\"",
+    "postpublish": "node -e \"console.log('Lifecycle Test: postpublish - Runs after publishing package')\"",
+    "preinstall": "node -e \"console.log('Lifecycle Test: preinstall - Runs before package is installed')\"",
+    "install": "node -e \"console.log('Lifecycle Test: install - Runs when package is installed')\"",
+    "postinstall": "node -e \"console.log('Lifecycle Test: postinstall - Runs after package is installed')\"",
+    "preuninstall": "node -e \"console.log('Lifecycle Test: preuninstall - Runs before package is uninstalled')\"",
+    "uninstall": "node -e \"console.log('Lifecycle Test: uninstall - Runs when package is uninstalled')\"",
+    "postuninstall": "node -e \"console.log('Lifecycle Test: postuninstall - Runs after package is uninstalled')\"",
+    "pretest": "node -e \"console.log('Lifecycle Test: pretest - Runs before test script')\"",
+    "test": "node -e \"console.log('Lifecycle Test: test - Running tests'); console.log('Test passed!')\"",
+    "posttest": "node -e \"console.log('Lifecycle Test: posttest - Runs after test script')\"",
+    "prestart": "node -e \"console.log('Lifecycle Test: prestart - Runs before start script')\"",
+    "start": "node -e \"console.log('Lifecycle Test: start - Starting application'); require('./index.js')\"",
+    "poststart": "node -e \"console.log('Lifecycle Test: poststart - Runs after start script')\"",
+    "prestop": "node -e \"console.log('Lifecycle Test: prestop - Runs before stop script')\"",
+    "stop": "node -e \"console.log('Lifecycle Test: stop - Stopping application')\"",
+    "poststop": "node -e \"console.log('Lifecycle Test: poststop - Runs after stop script')\"",
+    "prebuild": "node -e \"console.log('Lifecycle Test: prebuild - Runs before build script')\"",
+    "build": "node -e \"console.log('Lifecycle Test: build - Building application')\"",
+    "postbuild": "node -e \"console.log('Lifecycle Test: postbuild - Runs after build script')\"",
+    "version": "node -e \"console.log('Lifecycle Test: version - Runs when git tag is updated')\"",
+    "postversion": "node -e \"console.log('Lifecycle Test: postversion - Runs after git tag is updated')\"",
+    "preshrinkwrap": "node -e \"console.log('Lifecycle Test: preshrinkwrap - Runs before shrinkwrap')\"",
+    "shrinkwrap": "node -e \"console.log('Lifecycle Test: shrinkwrap - Runs when generating npm-shrinkwrap.json')\"",
+    "postshrinkwrap": "node -e \"console.log('Lifecycle Test: postshrinkwrap - Runs after generating npm-shrinkwrap.json')\"",
+    "premytask": "echo 'Before mytask'",
+    "mytask": "echo 'Running mytask'",
+    "postmytask": "echo 'After mytask'",
+    "prepublishOnly": "echo '>> prepublishOnly running'",
+    "prepare": "echo '>> prepare running'",
+    "prepack": "echo '>> prepack running'",
+    "life-test": "npm run pretest && npm run test && npm run posttest"
+  },
+  "keywords": [
+    "npm",
+    "lifecycle",
+    "hooks",
+    "demo",
+    "tutorial"
+  ],
+  "author": "chenguzhen87 <chenguzhen87@gmail.com>",
+  "license": "MIT",  
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chenguzhen87/npm_lifecycle.git" 
+  },
+  "homepage": "https://github.com/chenguzhen87/npm_lifecycle#readme", 
+  "bugs": {
+    "url": "https://github.com/chenguzhen87/npm_lifecycle/issues"  
+  }
+}
